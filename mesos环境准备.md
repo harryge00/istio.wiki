@@ -1,0 +1,1 @@
+在部署istio之前，需要确保mesos-dns与cni插件已经安装。
