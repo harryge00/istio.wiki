@@ -1,4 +1,3 @@
-# CNI 集成
 Mesos 源码中已经有Mesos CNI: https://github.com/apache/mesos/tree/master/src/slave/containerizer/mesos/isolators/network/cni
 所以不管是rpm安装或者编译，都会产生cni插件的目录。rpm安装的方式，CNI插件在 `/usr/libexec/mesos`
 ```
