@@ -1,6 +1,6 @@
 在部署istio之前，需要确保mesos-dns与cni插件已经安装。
 
-# Mesos-DNS 部署
+## Mesos-DNS 简介
 Mesos-dns是 mesos 服务发现工具，能查找app的Ip，端口号以及master，leader等信息。在Apache Mesos 集群中,允许应用程序和服务通过域名系统(DNS)来相互定位。Mesos-DNS 的特点是轻量、无状态,易于部署和维护。Mesos-DNS 将每个集群中正在运行的应用程序的域名转换成IP 地址和端口号。这使得任何链接到集群中运行的服务都可以通过DNS 进行查找。 Mesos-DNS是简单和无状态的，它不需要一致性机制，持久存储或日志复制，因为应用所需的心跳，健康监控或生命周期管理等功能都已经由Master、Agent和框架所提供。Mesos-DNS可以通过使用像Marathon这样的框架来实现容错，可以监控应用程序运行状况并在应用出现故障时重新启动它。Mesos-DNS因故障重新启动时，无需进一步协调它会从Master节点检索最新的应用状态，然后处理DNS请求。可以通过增加Master节点，即可提高可用性并为大规模集群中的DNS请求提供负载均衡。
 
 ## Mesos-DNS 安装
